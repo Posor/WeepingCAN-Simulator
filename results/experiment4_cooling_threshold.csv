@@ -1,0 +1,14 @@
+cooling_msgs,bus_off_ecu,time_ms,cycles,victim_tec,attacker_tec
+0,none,,1000,0,128
+1,none,,1000,128,128
+2,victim,12500.0,125,259,134
+3,victim,6200.0,62,258,134
+4,victim,4300.0,43,261,132
+5,victim,3600.0,36,260,116
+6,victim,3600.0,36,260,80
+7,victim,3600.0,36,260,44
+8,victim,3600.0,36,260,8
+9,victim,3600.0,36,260,8
+10,victim,3600.0,36,260,8
+11,victim,3600.0,36,260,8
+12,victim,3600.0,36,260,8
