@@ -206,7 +206,7 @@ def experiment3_weepingcan(cooling_msgs=9):
         bus_off_ecu = 'victim'
     else:
         bus_off_ecu = 'none'
-    print(f"[Exp3 WeepingCAN cooling={cooling_msgs}] bus_off={bus_off_ecu} at t={t:.1f} ms "
+    print(f"[Exp3 WeepingCAN cooling={cooling_msgs}] bus_off_ecu={bus_off_ecu} at t={t:.1f} ms "
           f"({cycles} cycles), victim_tec={victim.tec}, attacker_tec={attacker.tec}, "
           f"f1_alerts={summary['f1_alerts']}, f2_alerts={summary['f2_alerts']}")
     return victim, attacker, summary, t
